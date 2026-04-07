@@ -1,0 +1,5 @@
+{
+  "name": "TruckLoad Optimizer",
+  "description": "A professional 2D bin-packing visualizer for optimizing truck loading space with PDF export and weight-based color coding.",
+  "requestFramePermissions": []
+}
